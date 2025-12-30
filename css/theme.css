@@ -1,0 +1,95 @@
+/* DARK BACKGROUND */
+.dark {
+    background: #0f172a; /* deep navy */
+    color: #e5e7eb;
+}
+
+/* MAIN CONTAINER */
+.dark .container {
+    background: #111827; /* dark slate */
+    border: 1px solid #1f2937;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* HEADING */
+.dark h1 {
+    color: #f9fafb;
+}
+
+/* INPUT */
+.dark #taskInput {
+    background: #020617;
+    color: #f9fafb;
+    border: 1px solid #374151;
+}
+
+.dark #taskInput::placeholder {
+    color: #9ca3af;
+}
+
+/* ADD BUTTON */
+.dark #taskForm button {
+    background: #2563eb; /* blue */
+    color: #ffffff;
+}
+
+.dark #taskForm button:hover {
+    background: #1d4ed8;
+}
+
+/* FILTER BUTTONS */
+.dark .filters button {
+    background: #1f2937;
+    color: #e5e7eb;
+    border: 1px solid #374151;
+}
+
+.dark .filters button:hover {
+    background: #374151;
+}
+
+/* TASK ITEM */
+.dark .task-item {
+    background: #020617;
+    border: 1px solid #1f2937;
+}
+
+.dark .task-item:hover {
+    background: #020617;
+}
+
+/* TASK TEXT */
+.dark .task-item span {
+    color: #e5e7eb;
+}
+
+/* COMPLETED TASK */
+.dark .completed span {
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+/* DELETE BUTTON */
+.dark .task-item button {
+    background: #dc2626;
+}
+
+.dark .task-item button:hover {
+    background: #b91c1c;
+}
+
+/* STATS */
+.dark .stats {
+    color: #d1d5db;
+}
+
+/* THEME TOGGLE BUTTON */
+.dark #themeToggle {
+    background: #1f2937;
+    color: #f9fafb;
+    border: 1px solid #374151;
+}
+
+.dark #themeToggle:hover {
+    background: #374151;
+}

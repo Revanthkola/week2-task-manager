@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #27bac296);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form */
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+#taskForm button {
+    padding: 10px 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#taskForm button:hover {
+    background: #5563d6;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.filters button {
+    flex: 1;
+    margin: 0 3px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #f1f1f1;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background: #ddd;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.task-item {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.task-item:hover {
+    transform: scale(1.02);
+    background: #f1f1f1;
+}
+
+.task-item span {
+    flex: 1;
+    margin-left: 10px;
+}
+
+.task-item button {
+    background: #ff4d4d;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-item button:hover {
+    background: #e63939;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Stats */
+.stats {
+    text-align: center;
+    margin: 15px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Theme Toggle */
+#themeToggle {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#themeToggle:hover {
+    background: #111;
+}
